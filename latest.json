@@ -1,13 +1,13 @@
 {
   "app": "Wrid Diet Desktop",
-  "version": "0.3.34",
+  "version": "0.3.35",
   "platform": "windows-x64",
   "min_os": "Windows 10 64-bit",
-  "file_name": "WridDietPos-0.3.34-x64.msi",
-  "size_bytes": 54513664,
-  "sha256": "64a3a116c9c59afaa3c01ad1c7bdbbe6e4b15f58ff3a665ee43b21f19f8c23f6",
-  "download_url": "https://github.com/3nady/wrid-diet-desktop-releases/releases/download/v0.3.34/WridDietPos-0.3.34-x64.msi",
-  "release_page": "https://github.com/3nady/wrid-diet-desktop-releases/releases/tag/v0.3.34",
-  "silent_install": "msiexec /i WridDietPos-0.3.34-x64.msi /qn",
-  "released_at": "2026-12-26"
+  "file_name": "WridDietPos-0.3.35-x64.msi",
+  "size_bytes": 54525952,
+  "sha256": "9b52bfe2ed9c990cf4eab5a4aca4404cf25b65bb8dc636756d40557d2d273f70",
+  "download_url": "https://github.com/3nady/wrid-diet-desktop-releases/releases/download/v0.3.35/WridDietPos-0.3.35-x64.msi",
+  "release_page": "https://github.com/3nady/wrid-diet-desktop-releases/releases/tag/v0.3.35",
+  "silent_install": "msiexec /i WridDietPos-0.3.35-x64.msi /qn",
+  "released_at": "2026-12-27"
 }
